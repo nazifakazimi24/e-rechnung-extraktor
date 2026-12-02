@@ -1,4 +1,4 @@
-"""Build the evaluation dataset ("ground truth") from ZUGFeRD sample invoices.
+"""It builds the evaluation dataset ("ground truth") from ZUGFeRD sample invoices.
 
 For every invoice folder, read the XML (the correct answers) and save the
 important fields in one CSV table. Later, the app extracts the same fields
